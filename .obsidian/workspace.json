@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "65f5c8a9e75280e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "23f804b9ca070c4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a3d49cce5e5fe796",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "产业/产业/产业建设/产业-产业-产业建设.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "产业-产业-产业建设"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "efa15c8de1051a59",
+    "type": "split",
+    "children": [
+      {
+        "id": "f749c10c12cd4f79",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3e5cf72fb8d355b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabeticalReverse",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "40695749fab256ee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "4de29169cf8ac8a6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1e98c20bdac79968",
+    "type": "split",
+    "children": [
+      {
+        "id": "4aa7c331035ee6d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d34a775c1c13ba2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "产业/产业/产业建设/产业-产业-产业建设.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "产业-产业-产业建设 的反向链接列表"
+            }
+          },
+          {
+            "id": "6139ea52d2fb90c9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "产业/产业/产业建设/产业-产业-产业建设.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "产业-产业-产业建设 的出链列表"
+            }
+          },
+          {
+            "id": "02fe6373b730513c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "93a512c485c89447",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "4928ce35d274a56c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "产业/产业/产业建设/产业-产业-产业建设.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "产业-产业-产业建设 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "c3e5cf72fb8d355b",
+  "lastOpenFiles": [
+    "战斗/战斗基础/施展功法/战斗-战斗基础-施展功法.md",
+    "战斗/距离与移动/身法/战斗-距离与移动-身法.md",
+    "战斗/距离与移动/距离/战斗-距离与移动-距离.md",
+    "战斗/攻击与防御/解封/战斗-攻击与防御-解封.md",
+    "战斗/攻击与防御/护体功法/战斗-攻击与防御-护体功法.md",
+    "战斗/攻击与防御/攻击/战斗-攻击与防御-攻击.md",
+    "战斗/攻击与防御/摧破功法/战斗-攻击与防御-摧破功法.md",
+    "战斗/攻击与防御/兵器攻击/战斗-攻击与防御-兵器攻击.md",
+    "战斗/标记与状态/部位状态/战斗-标记与状态-部位状态.md",
+    "人物/人物信息/称号/人物-人物信息-称号.md",
+    "主页/主页/主页/主页-主页-主页.md",
+    "未命名.canvas",
+    "未命名.base"
+  ]
+}
